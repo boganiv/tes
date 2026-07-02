@@ -10,31 +10,6 @@ from datetime import datetime
 
 DB_NAME = "p2p_auth.db"
 
-st.set_page_config(
-    page_title="Secure P2P Authentication",
-    page_icon="🔐",
-    layout="wide"
-)
-
-st.markdown("""
-<style>
-.stButton>button {
-    background-color: #22a447;
-    color: white;
-    border-radius: 10px;
-    padding: 0.6rem 1rem;
-    font-weight: 600;
-}
-.main-card {
-    background-color: #f7f9fc;
-    padding: 20px;
-    border-radius: 16px;
-    border: 1px solid #e5e7eb;
-}
-</style>
-""", unsafe_allow_html=True)
-
-
 # ---------------- DATABASE ----------------
 
 def get_connection():
@@ -206,6 +181,32 @@ if "current_peer" not in st.session_state:
 
 
 # ---------------- SIDEBAR ----------------
+
+
+st.set_page_config(
+    page_title="Secure P2P Authentication",
+    page_icon="🔐",
+    layout="wide"
+)
+
+st.markdown("""
+<style>
+.stButton>button {
+    background-color: #22a447;
+    color: white;
+    border-radius: 10px;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+}
+.main-card {
+    background-color: #f7f9fc;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+}
+</style>
+""", unsafe_allow_html=True)
+
 
 st.sidebar.title("🔐 P2P Security")
 
